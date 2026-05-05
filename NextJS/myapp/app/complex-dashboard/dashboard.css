@@ -1,0 +1,32 @@
+/* Container for the entire dashboard */
+.dashboard-container {
+  display: grid;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  height: 100vh;
+  grid-template-columns: 2fr 1fr; /* Two columns: Main wide, Side narrow */
+  grid-template-rows: auto 1fr 1fr; /* Three rows */
+  grid-template-areas:
+    "main section1"
+    "main section2"
+    "section3 section3"; /* Section 3 spans full width at bottom */
+}
+
+/* Individual Slot Styling */
+.main-content { grid-area: main; background: #aba6a6; border-radius: 12px; border: 1px solid #e2e8f0; padding: 20px; }
+.slot-1 { grid-area: section1; background: #444445; border-radius: 12px; border: 1px solid #e2e8f0; padding: 20px; }
+.slot-2 { grid-area: section2; background: #cdcfd0; border-radius: 12px; border: 1px solid #e2e8f0; padding: 20px; }
+.slot-3 { grid-area: section3; background: #797a7a; border-radius: 12px; border: 1px solid #e2e8f0; padding: 20px; min-height: 150px; }
+
+/* Responsive: Stack everything on mobile */
+@media (max-width: 768px) {
+  .dashboard-container {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "main"
+      "section1"
+      "section2"
+      "section3";
+    height: auto;
+  }
+}
