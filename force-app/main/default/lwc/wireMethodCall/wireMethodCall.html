@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="Wire method call example">
+        <p>Enter search term:</p>
+        <input type="text" label="Search Accounts" value={key} onchange={handleKeyChange}></input>
+        <div class="slds-p-around_medium">
+            <template for:each={wiredAccounts.data} for:item="account">
+                <p key={account.id}>{account.Name}</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

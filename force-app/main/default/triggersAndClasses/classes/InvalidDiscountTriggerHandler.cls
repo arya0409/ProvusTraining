@@ -1,4 +1,4 @@
-public class InvalidDiscountTriggerHandler {
+public with sharing class InvalidDiscountTriggerHandler {
 
     public static void invalidDiscount(List<QuoteLineItem> qli){
        for(QuoteLineItem item: qli){

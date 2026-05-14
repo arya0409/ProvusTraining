@@ -1,4 +1,4 @@
-public class TestDataClass {
+public inherited sharing class TestDataClass {
 
     public static Product_Category__c createProductCategory(){
 

@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "path": "c:/Users/Arya Godase/OneDrive/Desktop/VSCodeQuickstart"
+    }
+  ],
+  "settings": {
+    "eslint.workingDirectories": [
+      "c:/Users/Arya Godase/OneDrive/Desktop/VSCodeQuickstart"
+    ],
+    "eslint.validate": [
+      "javascript",
+      "typescript"
+    ],
+    "eslint.options": {
+      "overrideConfigFile": "c:\\Users\\Arya Godase\\OneDrive\\Desktop\\VSCodeQuickstart\\.eslintrc.json"
+    }
+  }
+}

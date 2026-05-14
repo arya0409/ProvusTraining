@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="related contacts">
+        <template if:true={contacts.data}>
+            <template for:each={contacts.data} for:item="contact">
+                <p key={contact.Id}>{contact.FirstName}</p>
+            </template>
+        </template>
+        <template if:true={contacts.error}>
+            <p>{contacts.error.message}</p>
+        </template>
+    </lightning-card>
+</template>

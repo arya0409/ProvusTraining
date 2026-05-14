@@ -1,4 +1,4 @@
-public class DiscountTriggerHandler {
+public with sharing class DiscountTriggerHandler {
 
     public static void handleDiscount(List<QuoteLineItem> qli){
         Set<Id> quoteIds=new Set<Id>();

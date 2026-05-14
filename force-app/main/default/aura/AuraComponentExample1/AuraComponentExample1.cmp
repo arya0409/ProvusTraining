@@ -1,0 +1,8 @@
+<aura:component>
+    <lightning:card>
+        <div class="slds-p-horizontal_medium">
+            <h1 class="slds-text-heading_medium">Hello, Aura Component!</h1>
+            <p>This is a simple example of an Aura component.</p>
+        </div>
+    </lightning:card>
+</aura:component>

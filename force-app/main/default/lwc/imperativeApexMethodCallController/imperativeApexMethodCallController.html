@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="ImperativeApexMethodCall">
+        <div class="slds-p-around_medium">
+            <lightning-button 
+                label="Show Accounts"
+                onclick={showAccountList}>
+            </lightning-button>
+            <template for:each={data} for:item="account">
+                 <p key={account.Id}>{account.Name}</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

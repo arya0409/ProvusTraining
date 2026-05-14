@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="parentLightningCard" >
+        <p class="slds-p-horizontal_small">
+            This is the parent component. It can pass data to the child component and also receive data from the child component.
+        </p>
+        <p>
+        message received from child component: {message}
+        </p>
+        <c-child-component onmessage={handleMessage}></c-child-component> 
+
+    </lightning-card>
+</template>
